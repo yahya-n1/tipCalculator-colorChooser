@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.geometry.Insets?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="ColorChooserController" spacing="15" alignment="CENTER" padding="20">
+
+    <Label text="Color Chooser" style="-fx-font-size: 24px;"/>
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Red:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <Slider fx:id="redSlider" min="0" max="255" value="0" GridPane.rowIndex="0" GridPane.columnIndex="1" prefWidth="200"/>
+        <TextField fx:id="redTextField" text="0" GridPane.rowIndex="0" GridPane.columnIndex="2" prefWidth="50"/>
+
+        <Label text="Green:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <Slider fx:id="greenSlider" min="0" max="255" value="0" GridPane.rowIndex="1" GridPane.columnIndex="1" prefWidth="200"/>
+        <TextField fx:id="greenTextField" text="0" GridPane.rowIndex="1" GridPane.columnIndex="2" prefWidth="50"/>
+
+        <Label text="Blue:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <Slider fx:id="blueSlider" min="0" max="255" value="0" GridPane.rowIndex="2" GridPane.columnIndex="1" prefWidth="200"/>
+        <TextField fx:id="blueTextField" text="0" GridPane.rowIndex="2" GridPane.columnIndex="2" prefWidth="50"/>
+    </GridPane>
+
+    <Pane fx:id="colorPane" prefWidth="300" prefHeight="100" style="-fx-background-color: rgb(0,0,0); -fx-border-color: black;"/>
+
+</VBox>

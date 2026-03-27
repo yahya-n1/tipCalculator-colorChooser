@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.Rectangle?>
+
+<TabPane xmlns:fx="http://javafx.com/fxml" fx:controller="MainWindowController">
+
+    <tabs>
+        <!-- Tip Calculator Tab -->
+        <Tab text="Tip Calculator">
+            <AnchorPane prefWidth="400" prefHeight="300">
+                <children>
+                    <Label layoutX="20" layoutY="20" text="Bill Amount:"/>
+                    <TextField fx:id="billField" layoutX="120" layoutY="20" prefWidth="100"/>
+
+                    <Label layoutX="20" layoutY="60" text="Tip %:"/>
+                    <Slider fx:id="tipSlider" layoutX="120" layoutY="60" min="0" max="30" prefWidth="150"/>
+                    <Label fx:id="tipLabel" layoutX="280" layoutY="60" text="15%"/>
+
+                    <Label layoutX="20" layoutY="100" text="Tip Amount:"/>
+                    <Slider fx:id="tipSlider" layoutX="120" layoutY="60" min="0" max="30" prefWidth="150"/>
+
+                    <TextField fx:id="billField" text="0.0" />
+                    <Slider fx:id="tipSlider" min="0" max="30" value="15" />
+                </children>
+            </AnchorPane>
+        </Tab>
+
+        <!-- Color Chooser Tab -->
+        <Tab text="Color Chooser">
+            <AnchorPane prefWidth="400" prefHeight="300">
+                <children>
+                    <TextField fx:id="billField" />
+                    <Slider fx:id="tipSlider" />
+                    <Label fx:id="tipLabel" />
+                    <Label fx:id="tipAmountLabel" />
+                    <Label fx:id="totalLabel" />
+
+                    <Label layoutX="20" layoutY="20" text="Red:"/>
+                    <Slider fx:id="redSlider" layoutX="120" layoutY="20" max="255"/>
+                    <TextField fx:id="redField" layoutX="280" layoutY="20" prefWidth="50"/>
+
+                    <Label layoutX="20" layoutY="60" text="Green:"/>
+                    <Slider fx:id="greenSlider" layoutX="120" layoutY="60" max="255"/>
+                    <TextField fx:id="greenField" layoutX="280" layoutY="60" prefWidth="50"/>
+
+                    <Label layoutX="20" layoutY="100" text="Blue:"/>
+                    <Slider fx:id="blueSlider" layoutX="120" layoutY="100" max="255"/>
+                    <TextField fx:id="blueField" layoutX="280" layoutY="100" prefWidth="50"/>
+
+                    <Rectangle fx:id="colorRect" layoutX="20" layoutY="150" width="310" height="100" stroke="black"/>
+                </children>
+            </AnchorPane>
+        </Tab>
+    </tabs>
+</TabPane>
